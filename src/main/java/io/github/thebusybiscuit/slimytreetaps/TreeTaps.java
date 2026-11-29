@@ -27,6 +27,7 @@ public class TreeTaps extends JavaPlugin implements SlimefunAddon {
 
     @Override
     public void onEnable() {
+        getLogger().info("✦ 🌳 Loading SlimyTreeTaps... ✦ | Original SlimyTreeTaps by TheBusyBiscuit | Maintained by wickidcow");
         saveDefaultConfig();
         FileConfiguration cfg = getConfig();
         LogCache.init(Tag.LOGS.getValues());
