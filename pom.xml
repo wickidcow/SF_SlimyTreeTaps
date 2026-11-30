@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>io.github.wickidcow</groupId>
     <artifactId>SF_SlimyTreeTaps</artifactId>
-    <version>1.0.5</version>
+    <version>1.0.6</version>
     <name>SF_SlimyTreeTaps</name>
     <description>Maintained SlimyTreeTaps addon with modern vanilla resin and copper-tier support for Slimefun Legacy.</description>
     <url>https://github.com/wickidcow/SF_SlimyTreeTaps</url>
